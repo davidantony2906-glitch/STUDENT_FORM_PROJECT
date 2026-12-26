@@ -1,0 +1,77 @@
+/* -------------------------------------------------
+   Student Form – simple, readable styling
+   ------------------------------------------------- */
+
+/* Page base */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 40px 10px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 28px;
+}
+
+/* Tables */
+table {
+  margin: auto;
+  border: 1px solid gray;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 5px;
+}
+
+td {
+  text-align: left;
+}
+
+/* Form table */
+#formTable {
+  padding: 7px;
+  width: 290px;
+  max-width: 100%;
+}
+
+#formTable th {
+  width: 60px;
+}
+
+/* Form controls */
+input:not([type="radio"]), select, button {
+  font: inherit;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+input:not([type="radio"]), select, #saveButton {
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Save button colour */
+#saveButton {
+  background-color: aquamarine;
+}
+
+/* Delete button colour (used on each row) */
+.deleteButton {
+  background-color: red;
+  color: white;
+}
+
+/* Student list – horizontal scroll on small screens */
+.studentList {
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.studentList th {
+  padding: 12px 8px;
+}

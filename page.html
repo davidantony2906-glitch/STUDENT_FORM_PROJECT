@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Form</title>
+
+  <!-- Link to the external stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>STUDENT FORM</h1>
+
+  <!-- Form to enter student details -->
+  <form id="studentForm">
+    <table id="formTable">
+      <tr>
+        <th><label for="studentName">Name</label></th>
+        <td><input type="text" id="studentName" placeholder="yosuva" required></td>
+      </tr>
+      <tr>
+        <th><label for="age">Age</label></th>
+        <td><input type="number" id="age" min="1" placeholder="23" required></td>
+      </tr>
+      <tr>
+        <th>Gender</th>
+        <td>
+          <label><input type="radio" name="gender" value="Male" checked> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </td>
+      </tr>
+      <tr>
+        <th><label for="course">Course</label></th>
+        <td>
+          <select id="course">
+            <option>JavaScript</option>
+            <option>PYTHON</option>
+            <option>Java</option>
+            <option>C++</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <th><label for="email">E‑mail</label></th>
+        <td><input type="email" id="email" placeholder="yosuva@gmail.com" required></td>
+      </tr>
+      <tr>
+        <td colspan="2"><button type="submit" id="saveButton">Save</button></td>
+      </tr>
+    </table>
+  </form>
+
+  <!-- Table that will hold the saved students -->
+  <div class="studentList">
+    <table>
+      <thead>
+        <tr>
+          <th>NAME</th>
+          <th>AGE</th>
+          <th>COURSE</th>
+          <th>GENDER</th>
+          <th>EMAIL</th>
+          <th>ACTION</th>
+        </tr>
+      </thead>
+      <tbody id="studentRows"></tbody>
+    </table>
+  </div>
+
+  <!-- Link to the external script -->
+  <script src="script.js"></script>
+</body>
+</html>
